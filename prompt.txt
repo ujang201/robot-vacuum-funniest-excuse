@@ -1,0 +1,5 @@
+The Robot Vacuum's Funniest Excuse — one line, at most 120 characters, in which a robot vacuum explains why it missed a spot, written by a deterministic TypeScript program (main.ts) that writes the excuse to entry.txt.
+
+The excuse: "I missed that spot because the dust bunny unionised, the rug ate my brush, and frankly, it pays rent now." (105 characters)
+
+Why it works: it is the vacuum speaking in its own voice, blaming the very things it is built to eat — the dust bunny has organised itself, the rug has swallowed the brush — and the punchline flips the power dynamic: the dirt, not the machine, is the one paying rent. Suction, brush, rug, dust bunny: the whole joke lives in a vacuum's world and lands in a single line with no setup.
